@@ -1,0 +1,5 @@
+#Ignore all shapefiles and folders in /data
+data/
+
+#Ignore all node modules
+node_modules/
